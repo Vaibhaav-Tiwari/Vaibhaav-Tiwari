@@ -10,7 +10,7 @@ Vaibhaav-Tiwari/Othello	a26fe9869fcd7fb342c921ef1702c4a551803cd0	104	1	2
 Vaibhaav-Tiwari/PlatyNotch	8a05bff691d715bd2550970bee3804f7daa1f856	0	0	0
 Vaibhaav-Tiwari/Project-Aware-Agent-Orchestrator	879e89a5ef16cf6e4d1560f131ddc94e9dd626cd	0	0	0
 Vaibhaav-Tiwari/RL-and-world-models	10151d1afa597a92840d275a34bcbaa4eecc8a8c	0	0	0
-Vaibhaav-Tiwari/Vaibhaav-Tiwari	1848ee77a06b0571575c69d0e2c673db5b3dd4d3	1485	611	11
+Vaibhaav-Tiwari/Vaibhaav-Tiwari	eb37e344aaa6542072164b79f47d246a2f408304	1485	611	11
 Vaibhaav-Tiwari/ae-lab	04c3235f1456965618c37dda204c0d2860b70f96	0	0	0
 Vaibhaav-Tiwari/agentevolver_implementation	c92fec15d2551e7e2a23a9ec1ea68161b3a55214	0	0	0
 Vaibhaav-Tiwari/ao-trial	b084682072c970d8abfda3c86507dc6715ba9417	622	0	2
@@ -27,7 +27,7 @@ Vaibhaav-Tiwari/lineage	d62292b880d870d2cac82e860a77e2af7a639d78	1	1	1
 Vaibhaav-Tiwari/mini-learning-projects	28eef174fad34d241411d3d2696502503f8db7d5	0	0	0
 Vaibhaav-Tiwari/neatlogs-hack	7201d16544d8c7c6b28e2e10d4b1c1b9f83218c3	94441	9390	358
 Vaibhaav-Tiwari/neatlogs-hackathon	925a255e52032c7d10f9c37b4fd5ffce48c02f5f	0	0	0
-Vaibhaav-Tiwari/neatlogs-prime-intellect	3dc5f1eb28a3ee71a519c500b741424fc60c0ff4	4533	0	1
+Vaibhaav-Tiwari/neatlogs-prime-intellect	c9c43ce15f451253382a026433e1608580cbd650	4533	0	1
 Vaibhaav-Tiwari/neural-collapse-trial	ab40e3634a6ce6cf63747cea06fb5bad8cda117e	0	0	0
 Vaibhaav-Tiwari/optimgrad	59839aaf3b356a94f7978cdf53197b8f6ce737d8	4	2	2
 Vaibhaav-Tiwari/pokerbot-arena	5b698df5f4abf1b77bfbec51637e3421f8942e9d	14024	9	5
