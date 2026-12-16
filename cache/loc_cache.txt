@@ -10,7 +10,7 @@ Vaibhaav-Tiwari/Othello	a26fe9869fcd7fb342c921ef1702c4a551803cd0	104	1	2
 Vaibhaav-Tiwari/PlatyNotch	8a05bff691d715bd2550970bee3804f7daa1f856	0	0	0
 Vaibhaav-Tiwari/Project-Aware-Agent-Orchestrator	879e89a5ef16cf6e4d1560f131ddc94e9dd626cd	0	0	0
 Vaibhaav-Tiwari/RL-and-world-models	10151d1afa597a92840d275a34bcbaa4eecc8a8c	0	0	0
-Vaibhaav-Tiwari/Vaibhaav-Tiwari	db9db4e2b2e97aa948a943cda8d15bc95756d771	1485	611	11
+Vaibhaav-Tiwari/Vaibhaav-Tiwari	d07a74e61583d87ade22fa7f2a79c24858464e20	1485	611	11
 Vaibhaav-Tiwari/ae-lab	04c3235f1456965618c37dda204c0d2860b70f96	0	0	0
 Vaibhaav-Tiwari/agentevolver_implementation	c92fec15d2551e7e2a23a9ec1ea68161b3a55214	0	0	0
 Vaibhaav-Tiwari/ao-trial	b084682072c970d8abfda3c86507dc6715ba9417	622	0	2
@@ -18,6 +18,7 @@ Vaibhaav-Tiwari/caust-preliminary	ad5d2de6267625f29d8d5245bb9430bb6b1beb88	0	0	0
 Vaibhaav-Tiwari/chip-design-groundup	d5d93ba9cb23466585f9416cabf3bc98690da43c	7084	41	31
 Vaibhaav-Tiwari/codiwiapp	9dd1532ab52bc33997e6c46b782d06761f8c7436	0	0	0
 Vaibhaav-Tiwari/deepseek-v3-jax	88c4cd71fb2662ca5a2334a9457489d5608df7a8	497	44	4
+Vaibhaav-Tiwari/directional-coherence-gates-experiment	4ecd4ebe0d21b13c6fbe11b4e277491f678f72e9	0	0	0
 Vaibhaav-Tiwari/docs	2e1e15f4f5b146528621bf510bae246207ee8dae	294	0	1
 Vaibhaav-Tiwari/fly-doom-jev	565e6ccd757ff794ead643dac7359efe67ec9db2	0	0	0
 Vaibhaav-Tiwari/histomoe-baseline	d335420df6fdc041b04fbb1c4b7bc7395c32e614	0	0	0
@@ -32,7 +33,7 @@ Vaibhaav-Tiwari/neatlogs-prime-intellect	c9c43ce15f451253382a026433e1608580cbd65
 Vaibhaav-Tiwari/neural-collapse-trial	ab40e3634a6ce6cf63747cea06fb5bad8cda117e	0	0	0
 Vaibhaav-Tiwari/optimgrad	59839aaf3b356a94f7978cdf53197b8f6ce737d8	4	2	2
 Vaibhaav-Tiwari/pokerbot-arena	5b698df5f4abf1b77bfbec51637e3421f8942e9d	14024	9	5
-Vaibhaav-Tiwari/profile	c9c58ce8af8aceca9e4a5d86580468437fe91b43	911	215	10
+Vaibhaav-Tiwari/profile	213ef5ac0a7ab1452bc030ac63c8c56916d2c669	911	215	10
 Vaibhaav-Tiwari/pytorch-tutorial	bf9e0f5525be7c097eac70769da08391b7a5072f	0	0	0
 Vaibhaav-Tiwari/radar	b0cdf6ac00a3a3e729a8d195f0690123cc931d06	0	0	0
 Vaibhaav-Tiwari/research-the-papers	3a7384459999b05953fd93365859db8951fc6887	0	0	0
