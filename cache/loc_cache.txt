@@ -10,7 +10,7 @@ Vaibhaav-Tiwari/Othello	a26fe9869fcd7fb342c921ef1702c4a551803cd0	104	1	2
 Vaibhaav-Tiwari/PlatyNotch	8a05bff691d715bd2550970bee3804f7daa1f856	0	0	0
 Vaibhaav-Tiwari/Project-Aware-Agent-Orchestrator	879e89a5ef16cf6e4d1560f131ddc94e9dd626cd	0	0	0
 Vaibhaav-Tiwari/RL-and-world-models	10151d1afa597a92840d275a34bcbaa4eecc8a8c	0	0	0
-Vaibhaav-Tiwari/Vaibhaav-Tiwari	9aec7094fbd4481e75e586efe4f597f1a5b37c01	1485	611	11
+Vaibhaav-Tiwari/Vaibhaav-Tiwari	6a299f9d906d22eac119e1bcd1a577bccfc91f36	1485	611	11
 Vaibhaav-Tiwari/ae-lab	04c3235f1456965618c37dda204c0d2860b70f96	0	0	0
 Vaibhaav-Tiwari/agentevolver_implementation	c92fec15d2551e7e2a23a9ec1ea68161b3a55214	0	0	0
 Vaibhaav-Tiwari/ao-trial	b084682072c970d8abfda3c86507dc6715ba9417	622	0	2
@@ -18,7 +18,7 @@ Vaibhaav-Tiwari/caust-preliminary	ad5d2de6267625f29d8d5245bb9430bb6b1beb88	0	0	0
 Vaibhaav-Tiwari/chip-design-groundup	d5d93ba9cb23466585f9416cabf3bc98690da43c	7084	41	31
 Vaibhaav-Tiwari/codiwiapp	9dd1532ab52bc33997e6c46b782d06761f8c7436	0	0	0
 Vaibhaav-Tiwari/cross-agent-provenance	40c78d0ede21f61fc2d6d734d2b4bedac1efa029	99249	86	2
-Vaibhaav-Tiwari/decodable-neq-load-bearing	dd8f4f02fb2a428d32cc17d8f7d5d4bbd6079c44	0	0	0
+Vaibhaav-Tiwari/decodable-neq-load-bearing	354aa607c55a070cbe219bfa23f7341fe89c12a6	0	0	0
 Vaibhaav-Tiwari/deepseek-v3-jax	88c4cd71fb2662ca5a2334a9457489d5608df7a8	497	44	4
 Vaibhaav-Tiwari/directional-coherence-gates-experiment	4ecd4ebe0d21b13c6fbe11b4e277491f678f72e9	0	0	0
 Vaibhaav-Tiwari/docs	2e1e15f4f5b146528621bf510bae246207ee8dae	294	0	1
