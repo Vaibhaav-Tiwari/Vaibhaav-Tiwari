@@ -10,7 +10,7 @@ Vaibhaav-Tiwari/Othello	a26fe9869fcd7fb342c921ef1702c4a551803cd0	104	1	2
 Vaibhaav-Tiwari/PlatyNotch	8a05bff691d715bd2550970bee3804f7daa1f856	0	0	0
 Vaibhaav-Tiwari/Project-Aware-Agent-Orchestrator	879e89a5ef16cf6e4d1560f131ddc94e9dd626cd	0	0	0
 Vaibhaav-Tiwari/RL-and-world-models	10151d1afa597a92840d275a34bcbaa4eecc8a8c	0	0	0
-Vaibhaav-Tiwari/Vaibhaav-Tiwari	6a299f9d906d22eac119e1bcd1a577bccfc91f36	1485	611	11
+Vaibhaav-Tiwari/Vaibhaav-Tiwari	844374d0b96bb3b6b589c70cc74a097bd8eba5e6	1485	611	11
 Vaibhaav-Tiwari/ae-lab	04c3235f1456965618c37dda204c0d2860b70f96	0	0	0
 Vaibhaav-Tiwari/agentevolver_implementation	c92fec15d2551e7e2a23a9ec1ea68161b3a55214	0	0	0
 Vaibhaav-Tiwari/ao-trial	b084682072c970d8abfda3c86507dc6715ba9417	622	0	2
@@ -35,6 +35,7 @@ Vaibhaav-Tiwari/neatlogs-prime-intellect	c9c43ce15f451253382a026433e1608580cbd65
 Vaibhaav-Tiwari/neural-collapse-trial	ab40e3634a6ce6cf63747cea06fb5bad8cda117e	0	0	0
 Vaibhaav-Tiwari/neuralese-monitor	baafebb3fbee69db41e139a336f777750f19d816	0	0	0
 Vaibhaav-Tiwari/optimgrad	59839aaf3b356a94f7978cdf53197b8f6ce737d8	4	2	2
+Vaibhaav-Tiwari/ouro-loop-monitorability	2f682e7631fad40863f70dfbb06caf7cb42aea6d	0	0	0
 Vaibhaav-Tiwari/pokerbot-arena	5b698df5f4abf1b77bfbec51637e3421f8942e9d	14024	9	5
 Vaibhaav-Tiwari/profile	1864e382237e81d733a6e615357e45faf6ce604e	911	215	10
 Vaibhaav-Tiwari/pytorch-tutorial	bf9e0f5525be7c097eac70769da08391b7a5072f	0	0	0

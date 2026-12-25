@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg?v=1798066758">
-  <source media="(prefers-color-scheme: light)" srcset="assets/light_mode.svg?v=1798066758">
-  <img alt="Vaibhaav Tiwari live developer profile" src="assets/dark_mode.svg?v=1798066758">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg?v=1798239510">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light_mode.svg?v=1798239510">
+  <img alt="Vaibhaav Tiwari live developer profile" src="assets/dark_mode.svg?v=1798239510">
 </picture>
